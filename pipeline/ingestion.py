@@ -85,20 +85,20 @@ def stream_tlc_chunks(
     logger.debug("  Schema: %s", schema.name)
 
     try:
-        reader = pd.read_csv(
+        # pyarrow engine doesn't support chunksize — read full file, then slice
+        full_df = pd.read_csv(
             filepath,
             dtype=dtype_map,
             parse_dates=parse_dates,
-            engine="pyarrow",       # hard requirement — no fallback
-            chunksize=chunksize,
-            on_bad_lines="skip",    # log-and-continue; TLC data has occasional bad rows
+            engine="pyarrow",
+            on_bad_lines="skip",
         )
     except Exception as exc:
         logger.error("Failed to open %s: %s", filepath.name, exc)
         return
 
-    for i, chunk in enumerate(reader):
-        # Rename to internal contract first so _clean_chunk uses stable names
+    for i, start in enumerate(range(0, len(full_df), chunksize)):
+        chunk = full_df.iloc[start:start + chunksize].copy()
         chunk = normalize_columns(chunk, schema)
         cleaned = _clean_chunk(chunk, schema, year_min, year_max, dropoff_max)
         if cleaned is not None and not cleaned.empty:
