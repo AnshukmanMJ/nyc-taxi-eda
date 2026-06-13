@@ -1,0 +1,132 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  # ── Python pipeline ──────────────────────────────────────────────────────────
+  python-lint:
+    name: Python · lint + type check
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install ruff mypy pandas-stubs pyarrow geopandas shapely
+          pip install -r requirements.txt
+
+      - name: Lint with ruff
+        run: ruff check pipeline/ utils/ run_pipeline.py download_data.py
+
+      - name: Type check with mypy
+        run: |
+          mypy pipeline/ utils/ \
+            --ignore-missing-imports \
+            --strict-optional \
+            --no-error-summary
+
+  python-smoke-test:
+    name: Python · pipeline smoke test
+    runs-on: ubuntu-latest
+    needs: python-lint
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Generate synthetic data
+        run: python utils/sample_data.py --n-rows 10000 --n-months 2
+
+      - name: Run pipeline smoke test
+        run: |
+          python - <<'EOF'
+          import sys, numpy as np, pandas as pd
+          from pathlib import Path
+          from unittest.mock import MagicMock
+          sys.path.insert(0, ".")
+
+          # Stub pyarrow for CI environments without it
+          try:
+              import pyarrow
+          except ImportError:
+              pa = MagicMock(); pa.__version__ = "14.0.0"
+              sys.modules["pyarrow"] = pa
+
+          from pipeline.schema import detect_schema, TLCSchema, normalize_columns, dtype_map_for, columns_to_parse_dates
+          from pipeline.ingestion import _clean_chunk
+          from pipeline.enrichment import _merge_zone_lookup
+          from pipeline.features import build_demand_feature_matrix
+          from pipeline.weather import join_weather_features
+
+          schema = detect_schema(Path("data/raw/tlc/yellow_tripdata_2015-01.csv"))
+          assert schema == TLCSchema.LATLON, f"Expected LATLON, got {schema}"
+
+          rng = np.random.default_rng(42)
+          ZONES = np.arange(1, 266); W = 1/np.sqrt(ZONES); W /= W.sum()
+
+          def load(path):
+              raw = pd.read_csv(path, dtype=dtype_map_for(schema),
+                                parse_dates=columns_to_parse_dates(schema), engine="c", nrows=3000)
+              c = _clean_chunk(normalize_columns(raw, schema), schema, "2015-01-01", "2015-12-31", "2016-01-01")
+              c["pu_location_id"] = pd.array(rng.choice(ZONES, len(c), p=W), dtype="Int16")
+              c["do_location_id"] = pd.array(rng.choice(ZONES, len(c), p=W), dtype="Int16")
+              return _merge_zone_lookup(c, Path("data/raw/taxi_zone_lookup.csv"))
+
+          df = pd.concat([load(Path(f"data/raw/tlc/yellow_tripdata_2015-0{m}.csv")) for m in (1,2)], ignore_index=True)
+          dm = build_demand_feature_matrix(df)
+          assert "surge_pressure_index" in dm.columns
+          assert "lag_24h_demand" in dm.columns
+          final = join_weather_features(dm, Path("data/raw/weather_nyc_2015.csv"))
+          assert final["temp_f"].isna().sum() == 0
+          print(f"Smoke test passed: {final.shape[0]} rows × {final.shape[1]} cols")
+          EOF
+
+  # ── Frontend ─────────────────────────────────────────────────────────────────
+  frontend-build:
+    name: Frontend · type check + build
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        working-directory: frontend
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Type check
+        run: npx tsc --noEmit
+
+      - name: Build
+        run: npm run build

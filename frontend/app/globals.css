@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg:             #080808;
+  --surface:        #0f0f0f;
+  --surface-2:      #141414;
+  --border:         #1e1e1e;
+  --border-2:       #2a2a2a;
+  --text-primary:   #efefef;
+  --text-secondary: #888;
+  --text-muted:     #444;
+  --cyan:           #22d3ee;
+  --green:          #4ade80;
+  --red:            #f87171;
+  --amber:          #fbbf24;
+  --purple:         #a78bfa;
+  --orange:         #fb923c;
+  --pink:           #f472b6;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.mono { font-family: "JetBrains Mono", "Fira Code", "SF Mono", ui-monospace, monospace; }
+
+.code-block {
+  background: #0a0a0a;
+  border: 1px solid var(--border-2);
+  border-radius: 6px;
+  padding: 14px 16px;
+  font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace;
+  font-size: 11px;
+  line-height: 1.75;
+  overflow-x: auto;
+}
+
+/* Syntax highlight */
+.kw  { color: #c792ea; }
+.fn  { color: #82aaff; }
+.str { color: #c3e88d; }
+.num { color: #f78c6c; }
+.cm  { color: #546e7a; }
+.op  { color: var(--cyan); }
+
+/* Scrollbar */
+::-webkit-scrollbar       { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: #222; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #333; }
+
+/* Animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.fade-up { animation: fadeUp 0.4s ease forwards; }
+
+.recharts-tooltip-wrapper { outline: none !important; }

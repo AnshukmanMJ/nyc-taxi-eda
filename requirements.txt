@@ -1,0 +1,13 @@
+# Core data stack
+pandas>=2.1.0
+numpy>=1.26.0
+
+# Parquet I/O + fast CSV parsing (hard requirement — not optional)
+pyarrow>=14.0.0
+
+# Spatial join: lat/lon → TLC zone ID (required for 2015 Kaggle dataset)
+geopandas>=0.14.0
+shapely>=2.0.0
+
+# Kaggle dataset download
+kaggle>=1.6.0

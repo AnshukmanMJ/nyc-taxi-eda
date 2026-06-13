@@ -1,0 +1,266 @@
+LocationID,Borough,Zone,service_zone
+1,Queens,Zone_1,Airports
+2,Manhattan,Zone_2,Yellow Zone
+3,Manhattan,Zone_3,Yellow Zone
+4,Manhattan,Zone_4,Yellow Zone
+5,Bronx,Zone_5,Boro Zone
+6,Bronx,Zone_6,Boro Zone
+7,Queens,Zone_7,Boro Zone
+8,Queens,Zone_8,Boro Zone
+9,Brooklyn,Zone_9,Boro Zone
+10,Staten Island,Zone_10,Boro Zone
+11,Bronx,Zone_11,Boro Zone
+12,Manhattan,Zone_12,Yellow Zone
+13,Bronx,Zone_13,Boro Zone
+14,Manhattan,Zone_14,Yellow Zone
+15,Queens,Zone_15,Boro Zone
+16,Manhattan,Zone_16,Yellow Zone
+17,Bronx,Zone_17,Boro Zone
+18,Brooklyn,Zone_18,Boro Zone
+19,Manhattan,Zone_19,Yellow Zone
+20,Brooklyn,Zone_20,Boro Zone
+21,Manhattan,Zone_21,Yellow Zone
+22,Manhattan,Zone_22,Yellow Zone
+23,Queens,Zone_23,Boro Zone
+24,Queens,Zone_24,Boro Zone
+25,Queens,Zone_25,Boro Zone
+26,Brooklyn,Zone_26,Boro Zone
+27,EWR,Zone_27,Airports
+28,EWR,Zone_28,Airports
+29,Queens,Zone_29,Boro Zone
+30,Queens,Zone_30,Boro Zone
+31,Queens,Zone_31,Boro Zone
+32,Brooklyn,Zone_32,Boro Zone
+33,Manhattan,Zone_33,Yellow Zone
+34,Queens,Zone_34,Boro Zone
+35,Brooklyn,Zone_35,Boro Zone
+36,Manhattan,Zone_36,Yellow Zone
+37,Brooklyn,Zone_37,Boro Zone
+38,Bronx,Zone_38,Boro Zone
+39,Staten Island,Zone_39,Boro Zone
+40,Brooklyn,Zone_40,Boro Zone
+41,Brooklyn,Zone_41,Boro Zone
+42,Manhattan,Zone_42,Yellow Zone
+43,Brooklyn,Zone_43,Boro Zone
+44,Manhattan,Zone_44,Yellow Zone
+45,Brooklyn,Zone_45,Boro Zone
+46,Bronx,Zone_46,Boro Zone
+47,Manhattan,Zone_47,Yellow Zone
+48,Queens,Zone_48,Boro Zone
+49,Manhattan,Zone_49,Yellow Zone
+50,Bronx,Zone_50,Boro Zone
+51,Queens,Zone_51,Boro Zone
+52,Manhattan,Zone_52,Yellow Zone
+53,Bronx,Zone_53,Boro Zone
+54,Manhattan,Zone_54,Yellow Zone
+55,Manhattan,Zone_55,Yellow Zone
+56,Manhattan,Zone_56,Yellow Zone
+57,Brooklyn,Zone_57,Boro Zone
+58,Queens,Zone_58,Boro Zone
+59,Manhattan,Zone_59,Yellow Zone
+60,Manhattan,Zone_60,Yellow Zone
+61,Brooklyn,Zone_61,Boro Zone
+62,Manhattan,Zone_62,Yellow Zone
+63,Manhattan,Zone_63,Yellow Zone
+64,Brooklyn,Zone_64,Boro Zone
+65,Manhattan,Zone_65,Yellow Zone
+66,Queens,Zone_66,Boro Zone
+67,Manhattan,Zone_67,Yellow Zone
+68,Staten Island,Zone_68,Boro Zone
+69,Brooklyn,Zone_69,Boro Zone
+70,Manhattan,Zone_70,Yellow Zone
+71,Queens,Zone_71,Boro Zone
+72,Staten Island,Zone_72,Boro Zone
+73,Brooklyn,Zone_73,Boro Zone
+74,Staten Island,Zone_74,Boro Zone
+75,Brooklyn,Zone_75,Boro Zone
+76,Brooklyn,Zone_76,Boro Zone
+77,Queens,Zone_77,Boro Zone
+78,EWR,Zone_78,Airports
+79,Staten Island,Zone_79,Boro Zone
+80,Brooklyn,Zone_80,Boro Zone
+81,Queens,Zone_81,Boro Zone
+82,Brooklyn,Zone_82,Boro Zone
+83,Brooklyn,Zone_83,Boro Zone
+84,Queens,Zone_84,Boro Zone
+85,Brooklyn,Zone_85,Boro Zone
+86,Queens,Zone_86,Boro Zone
+87,Queens,Zone_87,Boro Zone
+88,Staten Island,Zone_88,Boro Zone
+89,Manhattan,Zone_89,Yellow Zone
+90,Queens,Zone_90,Boro Zone
+91,Staten Island,Zone_91,Boro Zone
+92,Staten Island,Zone_92,Boro Zone
+93,Manhattan,Zone_93,Yellow Zone
+94,Bronx,Zone_94,Boro Zone
+95,EWR,Zone_95,Airports
+96,Staten Island,Zone_96,Boro Zone
+97,Manhattan,Zone_97,Yellow Zone
+98,EWR,Zone_98,Airports
+99,Bronx,Zone_99,Boro Zone
+100,Bronx,Zone_100,Boro Zone
+101,Brooklyn,Zone_101,Boro Zone
+102,Manhattan,Zone_102,Yellow Zone
+103,Bronx,Zone_103,Boro Zone
+104,Staten Island,Zone_104,Boro Zone
+105,Manhattan,Zone_105,Yellow Zone
+106,Brooklyn,Zone_106,Boro Zone
+107,Brooklyn,Zone_107,Boro Zone
+108,Staten Island,Zone_108,Boro Zone
+109,Manhattan,Zone_109,Yellow Zone
+110,Queens,Zone_110,Boro Zone
+111,Queens,Zone_111,Boro Zone
+112,Manhattan,Zone_112,Yellow Zone
+113,Queens,Zone_113,Boro Zone
+114,Manhattan,Zone_114,Yellow Zone
+115,Queens,Zone_115,Boro Zone
+116,Brooklyn,Zone_116,Boro Zone
+117,Staten Island,Zone_117,Boro Zone
+118,Manhattan,Zone_118,Yellow Zone
+119,Bronx,Zone_119,Boro Zone
+120,Manhattan,Zone_120,Yellow Zone
+121,Manhattan,Zone_121,Yellow Zone
+122,Brooklyn,Zone_122,Boro Zone
+123,Staten Island,Zone_123,Boro Zone
+124,Brooklyn,Zone_124,Boro Zone
+125,Manhattan,Zone_125,Yellow Zone
+126,Manhattan,Zone_126,Yellow Zone
+127,Bronx,Zone_127,Boro Zone
+128,Manhattan,Zone_128,Yellow Zone
+129,Manhattan,Zone_129,Yellow Zone
+130,Manhattan,Zone_130,Yellow Zone
+131,Brooklyn,Zone_131,Boro Zone
+132,Queens,Zone_132,Airports
+133,Bronx,Zone_133,Boro Zone
+134,Brooklyn,Zone_134,Boro Zone
+135,Manhattan,Zone_135,Yellow Zone
+136,Brooklyn,Zone_136,Boro Zone
+137,Bronx,Zone_137,Boro Zone
+138,Queens,Zone_138,Airports
+139,Staten Island,Zone_139,Boro Zone
+140,Brooklyn,Zone_140,Boro Zone
+141,Brooklyn,Zone_141,Boro Zone
+142,Brooklyn,Zone_142,Boro Zone
+143,Bronx,Zone_143,Boro Zone
+144,Manhattan,Zone_144,Yellow Zone
+145,Brooklyn,Zone_145,Boro Zone
+146,Bronx,Zone_146,Boro Zone
+147,Manhattan,Zone_147,Yellow Zone
+148,Bronx,Zone_148,Boro Zone
+149,Brooklyn,Zone_149,Boro Zone
+150,Bronx,Zone_150,Boro Zone
+151,Manhattan,Zone_151,Yellow Zone
+152,Brooklyn,Zone_152,Boro Zone
+153,Manhattan,Zone_153,Yellow Zone
+154,Queens,Zone_154,Boro Zone
+155,Manhattan,Zone_155,Yellow Zone
+156,Queens,Zone_156,Boro Zone
+157,Staten Island,Zone_157,Boro Zone
+158,Manhattan,Zone_158,Yellow Zone
+159,Bronx,Zone_159,Boro Zone
+160,Manhattan,Zone_160,Yellow Zone
+161,Brooklyn,Zone_161,Boro Zone
+162,Brooklyn,Zone_162,Boro Zone
+163,Brooklyn,Zone_163,Boro Zone
+164,EWR,Zone_164,Airports
+165,Queens,Zone_165,Boro Zone
+166,Manhattan,Zone_166,Yellow Zone
+167,Manhattan,Zone_167,Yellow Zone
+168,Bronx,Zone_168,Boro Zone
+169,Bronx,Zone_169,Boro Zone
+170,Brooklyn,Zone_170,Boro Zone
+171,Manhattan,Zone_171,Yellow Zone
+172,EWR,Zone_172,Airports
+173,Manhattan,Zone_173,Yellow Zone
+174,Manhattan,Zone_174,Yellow Zone
+175,Bronx,Zone_175,Boro Zone
+176,Bronx,Zone_176,Boro Zone
+177,Queens,Zone_177,Boro Zone
+178,Staten Island,Zone_178,Boro Zone
+179,Staten Island,Zone_179,Boro Zone
+180,Queens,Zone_180,Boro Zone
+181,Bronx,Zone_181,Boro Zone
+182,Manhattan,Zone_182,Yellow Zone
+183,Manhattan,Zone_183,Yellow Zone
+184,Queens,Zone_184,Boro Zone
+185,Queens,Zone_185,Boro Zone
+186,Manhattan,Zone_186,Yellow Zone
+187,Brooklyn,Zone_187,Boro Zone
+188,Bronx,Zone_188,Boro Zone
+189,Brooklyn,Zone_189,Boro Zone
+190,Brooklyn,Zone_190,Boro Zone
+191,Manhattan,Zone_191,Yellow Zone
+192,Brooklyn,Zone_192,Boro Zone
+193,Brooklyn,Zone_193,Boro Zone
+194,Manhattan,Zone_194,Yellow Zone
+195,EWR,Zone_195,Airports
+196,Brooklyn,Zone_196,Boro Zone
+197,Manhattan,Zone_197,Yellow Zone
+198,Queens,Zone_198,Boro Zone
+199,EWR,Zone_199,Airports
+200,Brooklyn,Zone_200,Boro Zone
+201,Manhattan,Zone_201,Yellow Zone
+202,Manhattan,Zone_202,Yellow Zone
+203,Queens,Zone_203,Boro Zone
+204,Manhattan,Zone_204,Yellow Zone
+205,Brooklyn,Zone_205,Boro Zone
+206,Queens,Zone_206,Boro Zone
+207,Staten Island,Zone_207,Boro Zone
+208,Manhattan,Zone_208,Yellow Zone
+209,Brooklyn,Zone_209,Boro Zone
+210,Queens,Zone_210,Boro Zone
+211,Manhattan,Zone_211,Yellow Zone
+212,Brooklyn,Zone_212,Boro Zone
+213,Manhattan,Zone_213,Yellow Zone
+214,Queens,Zone_214,Boro Zone
+215,Manhattan,Zone_215,Yellow Zone
+216,Brooklyn,Zone_216,Boro Zone
+217,Bronx,Zone_217,Boro Zone
+218,Brooklyn,Zone_218,Boro Zone
+219,Bronx,Zone_219,Boro Zone
+220,Queens,Zone_220,Boro Zone
+221,Bronx,Zone_221,Boro Zone
+222,Manhattan,Zone_222,Yellow Zone
+223,Manhattan,Zone_223,Yellow Zone
+224,Manhattan,Zone_224,Yellow Zone
+225,Bronx,Zone_225,Boro Zone
+226,Queens,Zone_226,Boro Zone
+227,Brooklyn,Zone_227,Boro Zone
+228,Manhattan,Zone_228,Yellow Zone
+229,Queens,Zone_229,Boro Zone
+230,Manhattan,Zone_230,Yellow Zone
+231,Queens,Zone_231,Boro Zone
+232,Brooklyn,Zone_232,Boro Zone
+233,Brooklyn,Zone_233,Boro Zone
+234,Queens,Zone_234,Boro Zone
+235,Manhattan,Zone_235,Yellow Zone
+236,Brooklyn,Zone_236,Boro Zone
+237,Manhattan,Zone_237,Yellow Zone
+238,Bronx,Zone_238,Boro Zone
+239,Brooklyn,Zone_239,Boro Zone
+240,EWR,Zone_240,Airports
+241,Manhattan,Zone_241,Yellow Zone
+242,Staten Island,Zone_242,Boro Zone
+243,Bronx,Zone_243,Boro Zone
+244,Brooklyn,Zone_244,Boro Zone
+245,Bronx,Zone_245,Boro Zone
+246,Queens,Zone_246,Boro Zone
+247,Queens,Zone_247,Boro Zone
+248,Bronx,Zone_248,Boro Zone
+249,Manhattan,Zone_249,Yellow Zone
+250,Bronx,Zone_250,Boro Zone
+251,Brooklyn,Zone_251,Boro Zone
+252,Manhattan,Zone_252,Yellow Zone
+253,EWR,Zone_253,Airports
+254,Queens,Zone_254,Boro Zone
+255,Brooklyn,Zone_255,Boro Zone
+256,Brooklyn,Zone_256,Boro Zone
+257,Bronx,Zone_257,Boro Zone
+258,Manhattan,Zone_258,Yellow Zone
+259,Queens,Zone_259,Boro Zone
+260,Queens,Zone_260,Boro Zone
+261,Queens,Zone_261,Boro Zone
+262,Manhattan,Zone_262,Yellow Zone
+263,Queens,Zone_263,Boro Zone
+264,Manhattan,Zone_264,Yellow Zone
+265,Brooklyn,Zone_265,Boro Zone
