@@ -1,12 +1,12 @@
 {
   "meta": {
     "year": 2015,
-    "synthetic": true,
-    "total_matrix_rows": 100800,
-    "zone_count": 35,
+    "synthetic": false,
+    "total_matrix_rows": 354362,
+    "zone_count": 262,
     "date_range": [
       "2015-01-01",
-      "2015-12-31"
+      "2016-03-31"
     ],
     "boroughs": [
       "Manhattan",
@@ -20,7 +20,7 @@
     "baseline_mb": 26000,
     "optimized_mb": 4700,
     "memory_reduction_pct": 81.9,
-    "feature_count": 26,
+    "feature_count": 21,
     "schema": [
       {
         "col": "pu_location_id",
@@ -200,156 +200,156 @@
     ]
   },
   "kpis": {
-    "total_trips": 8814370,
-    "total_revenue": 121707773.1,
-    "avg_fare": 12.01,
-    "surge_rows": 5215,
-    "surge_pct": 5.2,
+    "total_trips": 45577046,
+    "total_revenue": 705416704.0,
+    "avg_fare": 14.95,
+    "surge_rows": 13457,
+    "surge_pct": 3.8,
     "peak_hour": 18
   },
   "hourly_demand": [
     {
       "hour": 0,
       "label": "00:00",
-      "avg_trips": 84.2,
+      "avg_trips": 102.8,
       "is_peak": false
     },
     {
       "hour": 1,
       "label": "01:00",
-      "avg_trips": 84.7,
+      "avg_trips": 77.6,
       "is_peak": false
     },
     {
       "hour": 2,
       "label": "02:00",
-      "avg_trips": 74.5,
+      "avg_trips": 61.1,
       "is_peak": false
     },
     {
       "hour": 3,
       "label": "03:00",
-      "avg_trips": 75.0,
+      "avg_trips": 47.0,
       "is_peak": false
     },
     {
       "hour": 4,
       "label": "04:00",
-      "avg_trips": 74.0,
+      "avg_trips": 34.6,
       "is_peak": false
     },
     {
       "hour": 5,
       "label": "05:00",
-      "avg_trips": 74.4,
+      "avg_trips": 32.2,
       "is_peak": false
     },
     {
       "hour": 6,
       "label": "06:00",
-      "avg_trips": 74.9,
+      "avg_trips": 67.0,
       "is_peak": false
     },
     {
       "hour": 7,
       "label": "07:00",
-      "avg_trips": 119.1,
+      "avg_trips": 110.2,
       "is_peak": true
     },
     {
       "hour": 8,
       "label": "08:00",
-      "avg_trips": 119.7,
+      "avg_trips": 134.9,
       "is_peak": true
     },
     {
       "hour": 9,
       "label": "09:00",
-      "avg_trips": 119.5,
+      "avg_trips": 143.5,
       "is_peak": true
     },
     {
       "hour": 10,
       "label": "10:00",
-      "avg_trips": 74.7,
+      "avg_trips": 142.8,
       "is_peak": false
     },
     {
       "hour": 11,
       "label": "11:00",
-      "avg_trips": 74.7,
+      "avg_trips": 150.1,
       "is_peak": false
     },
     {
       "hour": 12,
       "label": "12:00",
-      "avg_trips": 74.2,
+      "avg_trips": 158.5,
       "is_peak": false
     },
     {
       "hour": 13,
       "label": "13:00",
-      "avg_trips": 74.5,
+      "avg_trips": 156.2,
       "is_peak": false
     },
     {
       "hour": 14,
       "label": "14:00",
-      "avg_trips": 74.9,
+      "avg_trips": 160.6,
       "is_peak": false
     },
     {
       "hour": 15,
       "label": "15:00",
-      "avg_trips": 74.5,
+      "avg_trips": 156.9,
       "is_peak": false
     },
     {
       "hour": 16,
       "label": "16:00",
-      "avg_trips": 74.8,
+      "avg_trips": 143.4,
       "is_peak": false
     },
     {
       "hour": 17,
       "label": "17:00",
-      "avg_trips": 119.5,
+      "avg_trips": 165.7,
       "is_peak": true
     },
     {
       "hour": 18,
       "label": "18:00",
-      "avg_trips": 120.0,
+      "avg_trips": 194.8,
       "is_peak": true
     },
     {
       "hour": 19,
       "label": "19:00",
-      "avg_trips": 119.7,
+      "avg_trips": 193.8,
       "is_peak": true
     },
     {
       "hour": 20,
       "label": "20:00",
-      "avg_trips": 74.1,
+      "avg_trips": 178.6,
       "is_peak": false
     },
     {
       "hour": 21,
       "label": "21:00",
-      "avg_trips": 74.5,
+      "avg_trips": 172.4,
       "is_peak": false
     },
     {
       "hour": 22,
       "label": "22:00",
-      "avg_trips": 84.1,
+      "avg_trips": 160.5,
       "is_peak": true
     },
     {
       "hour": 23,
       "label": "23:00",
-      "avg_trips": 84.3,
+      "avg_trips": 133.6,
       "is_peak": true
     }
   ],
@@ -357,383 +357,345 @@
     {
       "dow": 0,
       "label": "Mon",
-      "avg_trips": 85.0
+      "avg_trips": 114.4
     },
     {
       "dow": 1,
       "label": "Tue",
-      "avg_trips": 86.0
+      "avg_trips": 127.3
     },
     {
       "dow": 2,
       "label": "Wed",
-      "avg_trips": 86.2
+      "avg_trips": 134.8
     },
     {
       "dow": 3,
       "label": "Thu",
-      "avg_trips": 85.1
+      "avg_trips": 137.5
     },
     {
       "dow": 4,
       "label": "Fri",
-      "avg_trips": 91.1
+      "avg_trips": 137.1
     },
     {
       "dow": 5,
       "label": "Sat",
-      "avg_trips": 88.9
+      "avg_trips": 134.1
     },
     {
       "dow": 6,
       "label": "Sun",
-      "avg_trips": 89.7
+      "avg_trips": 114.5
     }
   ],
   "top_surge_zones": [
     {
-      "zone_id": 229,
-      "zone_name": "Turtle Bay/United Nations",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.008,
-      "surge_hours": 159,
-      "total_trips": 269716,
-      "avg_fare": 11.95
+      "zone_id": 6,
+      "zone_name": "Zone 6",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.331,
+      "surge_hours": 11,
+      "total_trips": 176,
+      "avg_fare": 19.17
     },
     {
-      "zone_id": 186,
-      "zone_name": "Penn Station/Madison Sq W",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.008,
-      "surge_hours": 161,
-      "total_trips": 269163,
-      "avg_fare": 12.0
+      "zone_id": 98,
+      "zone_name": "Zone 98",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.305,
+      "surge_hours": 23,
+      "total_trips": 254,
+      "avg_fare": 19.08
     },
     {
-      "zone_id": 151,
-      "zone_name": "Manhattan Valley",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.006,
-      "surge_hours": 153,
-      "total_trips": 270507,
-      "avg_fare": 12.03
+      "zone_id": 99,
+      "zone_name": "Zone 99",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.292,
+      "surge_hours": 0,
+      "total_trips": 11,
+      "avg_fare": 13.87
     },
     {
-      "zone_id": 4,
-      "zone_name": "Alphabet City",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.006,
-      "surge_hours": 147,
-      "total_trips": 269309,
-      "avg_fare": 11.97
+      "zone_id": 156,
+      "zone_name": "Zone 156",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.281,
+      "surge_hours": 1,
+      "total_trips": 20,
+      "avg_fare": 17.36
     },
     {
-      "zone_id": 237,
-      "zone_name": "Upper East Side South",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.005,
-      "surge_hours": 161,
-      "total_trips": 271439,
-      "avg_fare": 12.03
+      "zone_id": 221,
+      "zone_name": "Zone 221",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.264,
+      "surge_hours": 8,
+      "total_trips": 439,
+      "avg_fare": 15.19
     },
     {
-      "zone_id": 68,
-      "zone_name": "East Chelsea",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.005,
-      "surge_hours": 153,
-      "total_trips": 271074,
-      "avg_fare": 12.05
+      "zone_id": 139,
+      "zone_name": "Zone 139",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.219,
+      "surge_hours": 13,
+      "total_trips": 124,
+      "avg_fare": 24.07
     },
     {
-      "zone_id": 142,
-      "zone_name": "Lincoln Square East",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.005,
-      "surge_hours": 153,
-      "total_trips": 269942,
-      "avg_fare": 11.99
+      "zone_id": 111,
+      "zone_name": "Zone 111",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.194,
+      "surge_hours": 6,
+      "total_trips": 91,
+      "avg_fare": 12.83
     },
     {
-      "zone_id": 132,
-      "zone_name": "JFK Airport",
-      "borough": "Queens",
-      "service_zone": "Airports",
-      "avg_surge_index": 0.004,
-      "surge_hours": 120,
-      "total_trips": 67125,
-      "avg_fare": 11.96
+      "zone_id": 131,
+      "zone_name": "Zone 131",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.187,
+      "surge_hours": 41,
+      "total_trips": 424,
+      "avg_fare": 17.68
     },
     {
-      "zone_id": 41,
-      "zone_name": "Central Park",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.004,
-      "surge_hours": 141,
-      "total_trips": 270630,
-      "avg_fare": 11.94
+      "zone_id": 191,
+      "zone_name": "Zone 191",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.177,
+      "surge_hours": 28,
+      "total_trips": 418,
+      "avg_fare": 18.14
     },
     {
-      "zone_id": 211,
-      "zone_name": "SoHo",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.004,
-      "surge_hours": 139,
-      "total_trips": 269599,
-      "avg_fare": 12.07
+      "zone_id": 201,
+      "zone_name": "Zone 201",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.174,
+      "surge_hours": 2,
+      "total_trips": 30,
+      "avg_fare": 22.21
     },
     {
-      "zone_id": 43,
-      "zone_name": "Central Harlem",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.003,
-      "surge_hours": 160,
-      "total_trips": 268613,
-      "avg_fare": 12.02
+      "zone_id": 73,
+      "zone_name": "Zone 73",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.173,
+      "surge_hours": 7,
+      "total_trips": 108,
+      "avg_fare": 16.38
     },
     {
-      "zone_id": 138,
-      "zone_name": "LaGuardia Airport",
-      "borough": "Queens",
-      "service_zone": "Airports",
-      "avg_surge_index": 0.003,
-      "surge_hours": 125,
-      "total_trips": 67029,
-      "avg_fare": 12.14
+      "zone_id": 115,
+      "zone_name": "Zone 115",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.158,
+      "surge_hours": 7,
+      "total_trips": 283,
+      "avg_fare": 15.73
     },
     {
-      "zone_id": 113,
-      "zone_name": "Greenwich Village North",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.003,
-      "surge_hours": 154,
-      "total_trips": 268849,
-      "avg_fare": 12.01
+      "zone_id": 122,
+      "zone_name": "Zone 122",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.103,
+      "surge_hours": 27,
+      "total_trips": 1202,
+      "avg_fare": 14.24
     },
     {
-      "zone_id": 239,
-      "zone_name": "Upper West Side North",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.002,
-      "surge_hours": 156,
-      "total_trips": 270540,
-      "avg_fare": 12.01
+      "zone_id": 59,
+      "zone_name": "Zone 59",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.1,
+      "surge_hours": 2,
+      "total_trips": 31,
+      "avg_fare": 15.22
     },
     {
-      "zone_id": 13,
-      "zone_name": "Battery Park",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.002,
-      "surge_hours": 160,
-      "total_trips": 269843,
-      "avg_fare": 11.94
+      "zone_id": 3,
+      "zone_name": "Zone 3",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.099,
+      "surge_hours": 7,
+      "total_trips": 118,
+      "avg_fare": 17.49
     },
     {
-      "zone_id": 162,
-      "zone_name": "Midtown East",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.002,
-      "surge_hours": 147,
-      "total_trips": 271144,
-      "avg_fare": 12.03
+      "zone_id": 31,
+      "zone_name": "Zone 31",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.093,
+      "surge_hours": 5,
+      "total_trips": 122,
+      "avg_fare": 21.66
     },
     {
-      "zone_id": 236,
-      "zone_name": "Upper East Side North",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.001,
-      "surge_hours": 141,
-      "total_trips": 270348,
-      "avg_fare": 12.03
+      "zone_id": 172,
+      "zone_name": "Zone 172",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.091,
+      "surge_hours": 2,
+      "total_trips": 32,
+      "avg_fare": 28.09
     },
     {
-      "zone_id": 264,
-      "zone_name": "Yorkville West",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.001,
-      "surge_hours": 149,
-      "total_trips": 270628,
-      "avg_fare": 12.03
+      "zone_id": 218,
+      "zone_name": "Zone 218",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.076,
+      "surge_hours": 9,
+      "total_trips": 238,
+      "avg_fare": 24.75
     },
     {
-      "zone_id": 79,
-      "zone_name": "East Village",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.001,
-      "surge_hours": 152,
-      "total_trips": 270384,
-      "avg_fare": 12.06
+      "zone_id": 46,
+      "zone_name": "Zone 46",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.071,
+      "surge_hours": 1,
+      "total_trips": 26,
+      "avg_fare": 25.77
     },
     {
-      "zone_id": 114,
-      "zone_name": "Greenwich Village South",
-      "borough": "Manhattan",
-      "service_zone": "Yellow Zone",
-      "avg_surge_index": 0.001,
-      "surge_hours": 150,
-      "total_trips": 269899,
-      "avg_fare": 11.95
+      "zone_id": 64,
+      "zone_name": "Zone 64",
+      "borough": "Unknown",
+      "service_zone": "Boro Zone",
+      "avg_surge_index": 0.061,
+      "surge_hours": 5,
+      "total_trips": 80,
+      "avg_fare": 25.48
     }
   ],
-  "borough_breakdown": [
-    {
-      "borough": "EWR",
-      "total_trips": 33652,
-      "total_revenue": 467412.89,
-      "avg_fare": 12.05,
-      "surge_hours": 104
-    },
-    {
-      "borough": "Manhattan",
-      "total_trips": 8646564,
-      "total_revenue": 119384975.68,
-      "avg_fare": 12.01,
-      "surge_hours": 4866
-    },
-    {
-      "borough": "Queens",
-      "total_trips": 134154,
-      "total_revenue": 1855384.53,
-      "avg_fare": 12.05,
-      "surge_hours": 245
-    }
-  ],
+  "borough_breakdown": [],
   "revenue_tiers": [
     {
       "tier": "low",
-      "count": 20161
+      "count": 70873
     },
     {
       "tier": "below_avg",
-      "count": 20159
+      "count": 70880
     },
     {
       "tier": "avg",
-      "count": 20160
+      "count": 70864
     },
     {
       "tier": "above_avg",
-      "count": 20160
+      "count": 70872
     },
     {
       "tier": "high",
-      "count": 20160
+      "count": 70873
     }
   ],
-  "weather_impact": [
-    {
-      "condition": "Clear",
-      "avg_trips": 87.4,
-      "avg_fare": 12.01
-    },
-    {
-      "condition": "Rain",
-      "avg_trips": 87.7,
-      "avg_fare": 12.03
-    },
-    {
-      "condition": "Snow/Ice",
-      "avg_trips": 87.3,
-      "avg_fare": 11.98
-    }
-  ],
+  "weather_impact": [],
   "surge_histogram": [
     {
-      "bin": -2.3,
-      "count": 67
+      "bin": -2.35,
+      "count": 156
     },
     {
-      "bin": -1.95,
-      "count": 962
+      "bin": -1.93,
+      "count": 8335
     },
     {
-      "bin": -1.6,
-      "count": 5653
+      "bin": -1.51,
+      "count": 24232
     },
     {
-      "bin": -1.25,
-      "count": 11777
+      "bin": -1.09,
+      "count": 47076
     },
     {
-      "bin": -0.9,
-      "count": 14736
+      "bin": -0.68,
+      "count": 95752
     },
     {
-      "bin": -0.55,
-      "count": 15619
+      "bin": -0.26,
+      "count": 52682
     },
     {
-      "bin": -0.2,
-      "count": 14953
+      "bin": 0.16,
+      "count": 43508
     },
     {
-      "bin": 0.15,
-      "count": 11280
+      "bin": 0.57,
+      "count": 32724
     },
     {
-      "bin": 0.5,
-      "count": 7085
+      "bin": 0.99,
+      "count": 20936
     },
     {
-      "bin": 0.85,
-      "count": 4911
+      "bin": 1.41,
+      "count": 12276
     },
     {
-      "bin": 1.2,
-      "count": 4085
-    },
-    {
-      "bin": 1.54,
-      "count": 3495
-    },
-    {
-      "bin": 1.89,
-      "count": 2906
+      "bin": 1.83,
+      "count": 6692
     },
     {
       "bin": 2.24,
-      "count": 1878
+      "count": 3559
     },
     {
-      "bin": 2.59,
-      "count": 940
+      "bin": 2.66,
+      "count": 2237
     },
     {
-      "bin": 2.94,
-      "count": 339
+      "bin": 3.08,
+      "count": 1327
     },
     {
-      "bin": 3.29,
-      "count": 80
+      "bin": 3.5,
+      "count": 974
     },
     {
-      "bin": 3.64,
-      "count": 26
+      "bin": 3.91,
+      "count": 662
     },
     {
-      "bin": 3.99,
-      "count": 5
+      "bin": 4.33,
+      "count": 434
     },
     {
-      "bin": 4.34,
-      "count": 3
+      "bin": 4.75,
+      "count": 274
+    },
+    {
+      "bin": 5.17,
+      "count": 174
+    },
+    {
+      "bin": 5.58,
+      "count": 352
     }
   ]
 }

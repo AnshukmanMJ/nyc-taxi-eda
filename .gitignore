@@ -1,3 +1,6 @@
+# Raw TLC CSVs (large files — download via python download_data.py)
+data/raw/tlc/*.csv
+
 # Python
 __pycache__/
 *.py[cod]

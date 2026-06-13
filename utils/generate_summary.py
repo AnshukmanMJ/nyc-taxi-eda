@@ -84,6 +84,8 @@ def from_parquet(parquet_path: Path) -> dict:
 
     logger.info("Reading Parquet: %s", parquet_path)
     df = pd.read_parquet(parquet_path, engine="pyarrow")
+    if "pickup_dow" not in df.columns:
+        df["pickup_dow"] = pd.to_datetime(df["pickup_date"]).dt.dayofweek
     return _build_summary(df, synthetic=False)
 
 
